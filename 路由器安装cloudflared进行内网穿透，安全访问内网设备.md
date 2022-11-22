@@ -2,7 +2,7 @@
 Cloudflare推出了免费的Argo Tunnel，不管是内网还是公网都能建立连接，相比其他内网穿透软件，不需要准备vps，只需要域名就够了,  而且自带二重认证设置，比其他穿透软件更安全，就算公网暴露也不用去设置复制的防火墙，担心会受到攻击。
 缺点就是在国内使用速度慢，而且优先使用基于udp的quic连接，由于国内对udp的环境不友好，只能降级到用http建立隧道。 
 
-网上有很多nas教程，却没有路由器的教程，所以自制了路由器koolcenter用的软件，详细可以去[github](https://github.com/kusarihimekurame/cloudflared-koolcenter)上下载。   
+网上有很多nas教程，却没有路由器的教程，所以自制了路由器koolcenter用的软件，详细可以去[cloudflared-koolcenter](https://github.com/kusarihimekurame/cloudflared-koolcenter/releases)上下载。   
 
 ---
 
@@ -38,7 +38,7 @@ Cloudflare 推出的 Argo Tunnel 本意是保护 Web 应用程序，连接服务
 
 4. 选择**Save tunnel**。
 
-5. 接下来，[您需要安装并运行它](https://github.com/kusarihimekurame/cloudflared-koolcenter)。记录下面框中`sudo cloudflared service install`后面的一长串token代码，并写入安装后的token栏目中后提交。
+5. 接下来，[您需要安装并运行它](https://github.com/kusarihimekurame/cloudflared-koolcenter/releases)。记录下面框中`sudo cloudflared service install`后面的一长串token代码，并写入安装后的token栏目中后提交。
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/394b384d322544ca8f52e1e789cb4dbf.png)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/00939315f2d345f1b33f22cbc8e98ab6.png)
